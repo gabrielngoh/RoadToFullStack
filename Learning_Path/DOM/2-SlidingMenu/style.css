@@ -1,0 +1,15 @@
+.FoodList{
+    list-style: none;
+    display: none;
+    
+}
+span{
+    transform: rotate(45deg);
+}
+.show{
+    display: block;
+}
+p{
+    cursor: pointer;
+}
+
